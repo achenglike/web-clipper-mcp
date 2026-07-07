@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "web-clipper-mcp"
+version = "0.1.0"
+description = "MCP server for clipping web pages to Markdown with local images"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.25.0",
+    "requests>=2.31.0",
+    "readability-lxml>=0.8.1",
+    "html2text>=2024.2.0",
+    "lxml>=4.9.0",
+    "lxml_html_clean>=0.1.0",
+]
+
+[project.scripts]
+web-clipper-mcp = "web_clipper_mcp.server:main"
